@@ -68,6 +68,6 @@ docs/                          Project report and images
 
 ## Team
 
-Omar Mohamed Mustafa, Abdelhamed Mohamed, Omar Nagy El Naggar, Abdelrahman Noah and Marwan Mohamed.
+Omar Mohamed Mustafa, Abdelhamed Mohamed, Omar Nagy El Naggar, Abdelrahman Noah and Marwan Saleh.
 
 Built for CSE263 (Machine Learning and Pattern Recognition). See the [project report](docs/project-report.docx).
